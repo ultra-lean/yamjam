@@ -1,0 +1,4 @@
+extends: chain-base
+level: middle
+timeout: 30
+retries: 3

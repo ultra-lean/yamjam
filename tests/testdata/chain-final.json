@@ -1,0 +1,6 @@
+{
+  "level": "final",
+  "timeout": 30,
+  "retries": 3,
+  "debug": true
+}

@@ -1,0 +1,3 @@
+extends: ../shared/base-config
+app: MyApp
+port: 8080

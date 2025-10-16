@@ -1,0 +1,5 @@
+{
+  "name": "ArrayTest",
+  "tags": ["production"],
+  "ports": [8080, 8081]
+}

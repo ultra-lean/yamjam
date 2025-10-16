@@ -1,0 +1,12 @@
+defaults:
+  timeout: 30
+  retries: 3
+  debug: false
+
+development:
+  extends: $defaults
+  debug: true
+
+production:
+  extends: $defaults
+  timeout: 60

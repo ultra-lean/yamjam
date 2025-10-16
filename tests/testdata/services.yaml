@@ -1,0 +1,9 @@
+name: MyService
+
+database:
+  extends: connections$postgres
+  host: prod-db.example.com
+
+cache:
+  extends: connections$redis
+  host: cache.example.com

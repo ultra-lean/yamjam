@@ -1,0 +1,7 @@
+extends: deep-base
+server:
+  host: prod.example.com
+  ssl:
+    enabled: true
+  logging:
+    level: warn

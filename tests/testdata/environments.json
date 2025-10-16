@@ -1,0 +1,17 @@
+{
+  "defaults": {
+    "timeout": 30,
+    "retries": 3,
+    "debug": false
+  },
+  "development": {
+    "timeout": 30,
+    "retries": 3,
+    "debug": true
+  },
+  "production": {
+    "timeout": 60,
+    "retries": 3,
+    "debug": false
+  }
+}

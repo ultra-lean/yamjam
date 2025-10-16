@@ -1,0 +1,152 @@
+schema: yamkin
+feature: yamjam file loading with extends
+scenarios:
+- Given:
+    inputFile: ./testdata/simple.yaml
+    outputFile: ./testdata/simple.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/user.yaml
+    outputFile: ./testdata/user.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/environments.yaml
+    outputFile: ./testdata/environments.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/app.yaml
+    outputFile: ./testdata/app.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/services.yaml
+    outputFile: ./testdata/services.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/configs/app-config.yaml
+    outputFile: ./testdata/configs/app-config.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/subfolder-test.yaml
+    outputFile: ./testdata/subfolder-test.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/deep-merge.yaml
+    outputFile: ./testdata/deep-merge.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/array-replace.yaml
+    outputFile: ./testdata/array-replace.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected
+
+- Given:
+    inputFile: ./testdata/chain-final.yaml
+    outputFile: ./testdata/chain-final.json
+  When:
+    loadYaml:
+      from: inputFile
+      as: result
+    loadJson:
+      from: outputFile
+      as: expected
+  Then:
+    match:
+    - result
+    - expected

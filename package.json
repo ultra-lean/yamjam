@@ -1,0 +1,48 @@
+{
+  "name": "@ultra-lean-code/yamjam",
+  "version": "1.0.0",
+  "description": "Composable YAML configuration loader for @ultra-lean-code/yam - load and compose YAML files with inheritance",
+  "main": "lib/yamjam.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./lib/yamjam.js"
+    }
+  },
+  "files": [
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "directories": {
+    "lib": "lib",
+    "tests": "tests"
+  },
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "yaml",
+    "config",
+    "configuration",
+    "loader",
+    "extends",
+    "inheritance",
+    "composition",
+    "file-loader",
+    "composable"
+  ],
+  "author": "David Pither",
+  "license": "MIT",
+  "dependencies": {
+    "@ultra-lean-code/yam": "^1.0.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ultra-lean-code/yamjam.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ultra-lean-code/yamjam/issues"
+  },
+  "homepage": "https://github.com/ultra-lean-code/yamjam#readme"
+}

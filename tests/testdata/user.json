@@ -1,0 +1,27 @@
+{
+  "label": "User",
+  "fields": {
+    "id": {
+      "type": "email",
+      "isIdentity": true
+    },
+    "fullName": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "status": {
+      "type": "enum",
+      "options": ["active", "inactive"]
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 128
+    },
+    "whenCreated": {
+      "type": "datetime"
+    },
+    "whoCreated": {
+      "type": "string"
+    }
+  }
+}

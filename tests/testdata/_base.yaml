@@ -1,0 +1,12 @@
+label: Base Entity
+fields:
+  id:
+    type: uuid
+    isIdentity: true
+  name:
+    type: string
+    maxLength: 128
+  whenCreated:
+    type: datetime
+  whoCreated:
+    type: string

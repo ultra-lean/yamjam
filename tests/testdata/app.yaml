@@ -1,0 +1,3 @@
+extends: config-source$database
+name: MyApp
+ssl: true
